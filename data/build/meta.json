@@ -1,8 +1,8 @@
 {
-  "built_at": "2026-11-29T06:21:07+00:00",
+  "built_at": "2026-11-29T06:45:20+00:00",
   "totals": {
     "doctors": 40854,
-    "doctors_located": 31486,
+    "doctors_located": 31485,
     "places": 6604,
     "places_hospital": 1108,
     "places_clinic": 3002,
@@ -272,7 +272,7 @@
             27.7287,
             85.5251
           ],
-          "doctors": 1170
+          "doctors": 1169
         },
         {
           "name": "Chitwan",
