@@ -1,5 +1,5 @@
 {
-  "next": 7367,
+  "next": 9311,
   "max_found": 42321,
   "sweeps_completed": 2,
   "frontier": 42321,
@@ -105,7 +105,7 @@
     0.32,
     0.32
   ],
-  "last_run": "2026-11-29T03:19:43+00:00",
+  "last_run": "2026-11-29T03:49:56+00:00",
   "addr_backfill_end": 4277,
   "addr_backfill_next": 4278
 }
