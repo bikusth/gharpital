@@ -1,7 +1,7 @@
 {
-  "built_at": "2026-11-29T05:20:40+00:00",
+  "built_at": "2026-11-29T05:50:53+00:00",
   "totals": {
-    "doctors": 40852,
+    "doctors": 40854,
     "doctors_located": 31487,
     "places": 6604,
     "places_hospital": 1108,
@@ -130,7 +130,7 @@
             26.8785,
             87.3539
           ],
-          "doctors": 953
+          "doctors": 952
         },
         {
           "name": "Taplejung",
@@ -282,7 +282,7 @@
             27.8805,
             84.7965
           ],
-          "doctors": 912
+          "doctors": 913
         },
         {
           "name": "Dhading",
