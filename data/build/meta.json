@@ -1,8 +1,8 @@
 {
-  "built_at": "2026-11-29T05:50:53+00:00",
+  "built_at": "2026-11-29T06:21:07+00:00",
   "totals": {
     "doctors": 40854,
-    "doctors_located": 31487,
+    "doctors_located": 31486,
     "places": 6604,
     "places_hospital": 1108,
     "places_clinic": 3002,
@@ -211,7 +211,7 @@
             27.4632,
             84.9731
           ],
-          "doctors": 836
+          "doctors": 835
         },
         {
           "name": "Rautahat",
