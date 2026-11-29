@@ -1,8 +1,8 @@
 {
-  "built_at": "2026-11-22T01:03:59+00:00",
+  "built_at": "2026-11-29T01:49:09+00:00",
   "totals": {
-    "doctors": 40835,
-    "doctors_located": 31472,
+    "doctors": 40852,
+    "doctors_located": 31488,
     "places": 6604,
     "places_hospital": 1108,
     "places_clinic": 3002,
@@ -30,7 +30,7 @@
             27.4621,
             87.2754
           ],
-          "doctors": 82
+          "doctors": 83
         },
         {
           "name": "Dhankuta",
@@ -90,7 +90,7 @@
             27.5263,
             86.6858
           ],
-          "doctors": 74
+          "doctors": 75
         },
         {
           "name": "Panchthar",
@@ -191,7 +191,7 @@
             27.1339,
             86.2597
           ],
-          "doctors": 1264
+          "doctors": 1265
         },
         {
           "name": "Mahottari",
@@ -201,7 +201,7 @@
             27.1684,
             85.9452
           ],
-          "doctors": 1195
+          "doctors": 1196
         },
         {
           "name": "Parsa",
@@ -211,7 +211,7 @@
             27.4632,
             84.9731
           ],
-          "doctors": 835
+          "doctors": 836
         },
         {
           "name": "Rautahat",
@@ -272,7 +272,7 @@
             27.7287,
             85.5251
           ],
-          "doctors": 1168
+          "doctors": 1170
         },
         {
           "name": "Chitwan",
@@ -302,7 +302,7 @@
             28.1742,
             86.5546
           ],
-          "doctors": 93
+          "doctors": 94
         },
         {
           "name": "Kathmandu",
@@ -312,7 +312,7 @@
             27.8177,
             85.5657
           ],
-          "doctors": 6907
+          "doctors": 6908
         },
         {
           "name": "Kavrepalanchok",
@@ -413,7 +413,7 @@
             28.6353,
             83.6746
           ],
-          "doctors": 239
+          "doctors": 240
         },
         {
           "name": "Gorkha",
@@ -513,7 +513,7 @@
             28.1292,
             84.5588
           ],
-          "doctors": 356
+          "doctors": 357
         }
       ]
     },
@@ -544,7 +544,7 @@
             28.3379,
             82.1942
           ],
-          "doctors": 353
+          "doctors": 354
         },
         {
           "name": "Bardiya",
@@ -644,7 +644,7 @@
             27.7679,
             83.633
           ],
-          "doctors": 1240
+          "doctors": 1242
         }
       ]
     },
@@ -705,7 +705,7 @@
             29.508,
             82.5907
           ],
-          "doctors": 71
+          "doctors": 72
         },
         {
           "name": "Kalikot",
@@ -796,7 +796,7 @@
             30.0542,
             81.5647
           ],
-          "doctors": 71
+          "doctors": 72
         },
         {
           "name": "Bajura",
