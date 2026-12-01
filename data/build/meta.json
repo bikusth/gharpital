@@ -1,16 +1,16 @@
 {
-  "built_at": "2026-11-29T06:45:20+00:00",
+  "built_at": "2026-12-01T21:56:48+00:00",
   "totals": {
     "doctors": 40854,
     "doctors_located": 31485,
     "places": 6604,
-    "places_hospital": 1108,
-    "places_clinic": 3002,
+    "places_hospital": 1107,
+    "places_clinic": 3003,
     "places_dentist": 412,
     "places_optometry": 260,
     "places_specialized": 100,
-    "places_pharmacy": 1553,
-    "places_ayurveda": 169
+    "places_pharmacy": 1552,
+    "places_ayurveda": 170
   },
   "provinces": [
     {

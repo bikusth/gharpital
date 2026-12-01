@@ -2320,7 +2320,8 @@ osm-n4800828229,Shrijana Pharmacy,,pharmacy,,,,Gandaki,Gorkha,,27.994296,84.6283
 osm-n4208543690,pharmacy bungkot,,pharmacy,,,,Gandaki,Gorkha,,27.959831,84.674602,,,,,OpenStreetMap
 osm-w638772186,Birthing Center & Outreach Clinic,,specialized,,Maternity,,Gandaki,Gorkha,,28.517088,85.088086,,,,,OpenStreetMap
 osm-n5459447726,Aavash Ayurvedic Pharma,,ayurveda,,,,Gandaki,Kaski,,28.19113,83.968154,+977 9846072765;+977 9846043586,,8:00-20:00,,OpenStreetMap
-osm-n5255460821,Ayurvedic Health Home,,ayurveda,,,,Gandaki,Kaski,"Lakeside, Pokhara",28.216686,83.961079,+97761463205,https://ayurveda.com.np/,,,OpenStreetMap
+osm-w419645367,Ayurveda Spa & Salon,,ayurveda,,,,Gandaki,Kaski,"Lakeside Marg, Pokhara",28.20945,83.958561,9818475117,https://ayurvedaspa.com.np/,Su-Sa 07:00-23:00,,OpenStreetMap
+osm-n5255460821,Ayurvedic Health Home,N'existe plus. It's definitely close,ayurveda,,,,Gandaki,Kaski,"Lakeside, Pokhara",28.216686,83.961079,+97761463205,https://ayurveda.com.np/,,,OpenStreetMap
 osm-n5383565226,Ayushree Ayurvedic Pharma,,ayurveda,,,Private,Gandaki,Kaski,,28.184164,84.037355,,,8:00-19:00,,OpenStreetMap
 osm-w489212578,Beghnas Ayurveda Ausadhalaye,,ayurveda,,,,Gandaki,Kaski,,28.18062,84.123413,,,,,OpenStreetMap
 osm-n5453758000,Ganesh Aayurveda Pharma,,ayurveda,,,,Gandaki,Kaski,,28.214971,83.975827,061-537773,,,,OpenStreetMap
@@ -3088,7 +3089,6 @@ osm-w787398185,Parbat District Hospital,,hospital,District,,,Gandaki,Parbat,,28.
 osm-n6518458611,Sahara Hospital,,hospital,,,,Gandaki,Parbat,"Pokhara - Baglung Highway, pokhara",28.220498,83.679034,,,,yes,OpenStreetMap
 osm-n9516302917,Bisesh Eye  Clinic,,optometry,,,,Gandaki,Parbat,,28.273716,83.743226,,,,,OpenStreetMap
 osm-w556430277,Chetan Pharmacy,,pharmacy,,,,Gandaki,Parbat,,28.273556,83.743565,,,,,OpenStreetMap
-osm-n4325622945,Hotel Benju,,pharmacy,,,,Gandaki,Parbat,,28.218966,83.678546,067420500,,,,OpenStreetMap
 osm-n6065816841,Nabin Medicals,,pharmacy,,,,Gandaki,Parbat,,28.273946,83.743319,067410014,,,,OpenStreetMap
 osm-n9619729739,Aladi Health Post,,clinic,Health post,,,Gandaki,Syangja,,27.985047,83.840611,,,,,OpenStreetMap
 osm-n11991439162,Archale Basic Health Care Center,,clinic,,,,Gandaki,Syangja,,28.037514,83.88507,,,,,OpenStreetMap
@@ -3100,8 +3100,7 @@ osm-n9619729720,Chhayachhetra Clinic,,clinic,,,,Gandaki,Syangja,,27.984731,83.76
 osm-n9619729738,City Health Center Kagatibhajyang,,clinic,Health post,,,Gandaki,Syangja,,27.994918,83.759893,,,,,OpenStreetMap
 osm-w870204109,Dhanubase Health Post,,clinic,Health post,,,Gandaki,Syangja,,27.993492,83.802341,9846150425,,,,OpenStreetMap
 osm-n9619729736,Dudhkgola Urban Health Post,,clinic,Health post,,,Gandaki,Syangja,,27.986006,83.738871,,,,,OpenStreetMap
-osm-n11991311270,Ganesh BHCC,,clinic,,,,Gandaki,Syangja,,28.123788,83.863012,,,,,OpenStreetMap
-osm-n5166616523,Ganeshpur Health Post,,clinic,Health post,,,Gandaki,Syangja,Jharbeni,28.122993,83.862808,,,Su-Fr 10:00-15:00,,OpenStreetMap
+osm-n5166616523,Ganeshpur Health Post,,clinic,Health post,,,Gandaki,Syangja,,28.123537,83.863055,,,,,OpenStreetMap
 osm-n1512400305,Health Post/Birth Clinic,,clinic,Health post,,,Gandaki,Syangja,,28.037937,83.773292,,,,,OpenStreetMap
 osm-n11991352516,Hiraganapata Urban Health Care Unit,,clinic,,,,Gandaki,Syangja,,28.084326,83.793784,,,,,OpenStreetMap
 osm-n9619729734,Jagatbhajyang Health Post,,clinic,Health post,,,Gandaki,Syangja,,27.964772,83.818319,,,,,OpenStreetMap
@@ -3123,7 +3122,7 @@ osm-n11991380230,Pelka Chaur BHCC,,clinic,,,,Gandaki,Syangja,,28.053071,83.84135
 osm-n11991402597,Rangbhang BHCC,,clinic,,,,Gandaki,Syangja,,28.064291,83.881098,,,,,OpenStreetMap
 osm-n11991363514,Rangkhola BHCC,,clinic,,,,Gandaki,Syangja,,28.083392,83.84973,,,,,OpenStreetMap
 osm-n3920285024,Sankhar Health Post,,clinic,Health post,,,Gandaki,Syangja,"Mohami Road, Sankhar",27.899898,83.933676,,,,,OpenStreetMap
-osm-w1304076740,Satupasal Urban Health Care Unit,,clinic,,,,Gandaki,Syangja,,28.091829,83.824381,,,,,OpenStreetMap
+osm-w1304076740,Satupasal Urban Health Care Unit,,clinic,,,,Gandaki,Syangja,,28.091829,83.824381,,,Mo-Fr 09:00-17:00,,OpenStreetMap
 osm-n11991400941,Setidobhan BHCC,,clinic,,,,Gandaki,Syangja,,28.157767,83.81675,,,,,OpenStreetMap
 osm-n11991327185,Shree Basic Health Care Center,,clinic,,,,Gandaki,Syangja,,28.102745,83.913813,,,,,OpenStreetMap
 osm-n9619729724,Sorek Health Post,,clinic,Health post,,,Gandaki,Syangja,,28.009882,83.755111,,,,,OpenStreetMap
@@ -3492,9 +3491,7 @@ osm-n8767771421,Malla pharmacy,,pharmacy,,,,Karnali,Mugu,,29.547563,82.157399,,,
 osm-n9796807790,"Samudayae Swasthya Ekae, Kilthoke",,clinic,,,,Karnali,Rukum West,,28.525696,82.432121,,,,,OpenStreetMap
 osm-w456192132,health post,,clinic,Health post,,,Karnali,Rukum West,,28.629278,82.449525,,,,,OpenStreetMap
 osm-n13788943601,Perfect Smile Dental Clinic,,dentist,,,,Karnali,Rukum West,मुसिकोट सडक,28.629295,82.45621,9860661996,,,,OpenStreetMap
-osm-w435336689,Rukum District Hospital,,hospital,District,,,Karnali,Rukum West,,28.641627,82.452642,,,,,OpenStreetMap
-osm-n13963759068,"Rukum District Hospital, Salley Rukum","रुकुम जिल्ला अस्पताल, सल्ले रुकुम",hospital,District,,,Karnali,Rukum West,,28.641085,82.451971,,,,,OpenStreetMap
-osm-w924025306,Salley Hospital Area,,hospital,,,,Karnali,Rukum West,,28.641014,82.452359,,,,,OpenStreetMap
+osm-n13963759068,"Rukum District Hospital, Salley Rukum","रुकुम जिल्ला अस्पताल, सल्ले रुकुम",hospital,District,,,Karnali,Rukum West,,28.641152,82.452635,,,,,OpenStreetMap
 osm-n6681202188,Badagaun health post,,clinic,Health post,,,Karnali,Salyan,,28.553958,82.241071,,,,,OpenStreetMap
 osm-n8180637617,Chhapa health post(छाप डाडां),,clinic,Health post,,,Karnali,Salyan,,28.483174,82.137145,,,,,OpenStreetMap
 osm-n10154848818,Darimjyula clinic,,clinic,,,,Karnali,Salyan,55DR015,28.33177,82.257652,,,Su-Fr 06:00-18:00,,OpenStreetMap
@@ -3754,6 +3751,7 @@ osm-n4631721492,Kankai Hospital,,hospital,,,,Koshi,Jhapa,,26.644388,87.997312,,,
 osm-n9768423688,Lifeline Hospital,,hospital,,,,Koshi,Jhapa,,26.667174,87.69851,023-580807,,,,OpenStreetMap
 osm-n3666610144,MEDICAL HOUSE,,hospital,,,,Koshi,Jhapa,,26.685003,87.991005,,,,,OpenStreetMap
 osm-n3588100499,Mahila Samudhaik Hospital,,hospital,,,,Koshi,Jhapa,,26.721368,88.050517,,,,,OpenStreetMap
+osm-w518832929,Manisha Medical,,hospital,,,,Koshi,Jhapa,,26.647216,88.153958,,,,,OpenStreetMap
 osm-n8419803617,Manmohan Memorial Eastern Regional Community Hospital,मनमोहन मेमोरियल पूर्वाञ्चल क्षेत्रीय सामुदायिक अस्पताल,hospital,District,,,Koshi,Jhapa,महेन्द्र राज्मार्ग्,26.643794,87.996845,023-533436;023-545252,,,,OpenStreetMap
 osm-w519898532,Mechi Zonal Hospital,,hospital,Provincial,,,Koshi,Jhapa,,26.557081,88.088085,023-520172,,,,OpenStreetMap
 osm-n9768423687,Namaste Public Hospital,,hospital,,,,Koshi,Jhapa,,26.659629,87.692151,023-583043,,,,OpenStreetMap
@@ -4380,6 +4378,7 @@ osm-n5428191442,Health care aspatal tatha prasutigriha,,specialized,,Maternity,P
 osm-n5392509042,Kanti Aarogya Clinic,,specialized,,Children's,,Lumbini,Banke,,28.065253,81.62489,081525717,,8:00-20:00,,OpenStreetMap
 osm-n5755961625,Sushil Koirala Memorial Cancer Hospital,सुशील कोइराला प्रखर क्यान्सर अस्पताल,specialized,,Cancer,,Lumbini,Banke,Nepalgunj Gulariya Road,28.129546,81.57314,,,24/7,yes,OpenStreetMap
 osm-n9794575425,अपांग बाल अस्पताल,,specialized,,Children's,,Lumbini,Banke,,28.080403,81.641926,,,,,OpenStreetMap
+osm-n14357990201,Health post,,clinic,Health post,,,Lumbini,Bardiya,,28.351485,81.715247,,,,,OpenStreetMap
 osm-n6493340385,Sorahawa PHC,,clinic,Health post,,,Lumbini,Bardiya,Nepalgung Gulariya Road,28.17213,81.503673,,,,,OpenStreetMap
 osm-w481787298,shristi medical hall,,clinic,,,,Lumbini,Bardiya,,28.208831,81.34205,,,,,OpenStreetMap
 osm-n9794638647,अन्जना स्वास्थ्य किलनिक,,clinic,,,,Lumbini,Bardiya,,28.214363,81.337982,,,,,OpenStreetMap
@@ -4515,6 +4514,7 @@ osm-w1066096719,कोइलाबास स्वास्थ्य चौक�
 osm-n9790122256,गंगापरस्पुर स्वास्थ्य चौकी,गंगापरस्पुर स्वास्थ्य चौकी,clinic,Health post,,,Lumbini,Dang,,27.81239,82.567074,,,,,OpenStreetMap
 osm-n9524465556,गाऊँ घर क्लिनिक,,clinic,,,,Lumbini,Dang,,28.140516,82.190687,,,,,OpenStreetMap
 osm-n9790122253,गोबरडीहा स्वास्थ्य चौकी,गोबरडीहा स्वास्थ्य चौकी,clinic,Health post,,,Lumbini,Dang,,27.814124,82.683361,,,,,OpenStreetMap
+osm-n14356762601,चौधरी क्लिनिक,,clinic,,,,Lumbini,Dang,,28.10091,82.289671,,,,,OpenStreetMap
 osm-n9790105080,डाबर आधारभूत स्वास्थ्य केन्द्र,डाबर आधारभूत स्वास्थ्य केन्द्र,clinic,Health post,,,Lumbini,Dang,,27.96562,82.608075,+977-9847846663,,,,OpenStreetMap
 osm-n9790105079,तापा सामुदायिक स्वास्थ्य केन्द्र,तापा सामुदायिक स्वास्थ्य केन्द्र,clinic,Health post,,,Lumbini,Dang,,28.046385,82.650662,+977-9809551791,,,,OpenStreetMap
 osm-n9288493464,देउखुरी स्वास्थ्य क्लिनिक,,clinic,,,,Lumbini,Dang,"मौरीघाट, राप्ती गाउँपालिका दाङ",27.847087,82.69851,9804567434,,,,OpenStreetMap

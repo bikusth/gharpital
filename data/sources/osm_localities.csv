@@ -2863,7 +2863,7 @@ Dharmeshwar,Dharmeshwar,धर्मेश्वर,locality,Bhaktapur,Bagmati,2
 Dihigau,,,locality,Bhaktapur,Bagmati,27.7051,85.4567
 Dobhane,,,locality,Bhaktapur,Bagmati,27.7022,85.4621
 Doreshwar,,,locality,Bhaktapur,Bagmati,27.6414,85.4352
-Gadgade,,,locality,Bhaktapur,Bagmati,27.7103,85.5132
+Gadgade,,,locality,Bhaktapur,Bagmati,27.7103,85.5131
 Gaindagau,,,locality,Bhaktapur,Bagmati,27.7,85.4428
 Gairigau,,,locality,Bhaktapur,Bagmati,27.7164,85.4944
 Gamcha,Gamcha,गाम्चा,locality,Bhaktapur,Bagmati,27.6557,85.3899
@@ -2942,7 +2942,7 @@ Thapagau,,,locality,Bhaktapur,Bagmati,27.7004,85.4503
 Thapatol,Thapatol,थापाटोल,locality,Bhaktapur,Bagmati,27.6663,85.3913
 Thasetar,,,locality,Bhaktapur,Bagmati,27.6525,85.4764
 Thimitar,Thimitar,थिमिटार,locality,Bhaktapur,Bagmati,27.6691,85.374
-Tigani,,,locality,Bhaktapur,Bagmati,27.6961,85.3916
+Tigani,Tigani,तिगानि,locality,Bhaktapur,Bagmati,27.6961,85.3916
 Tithali Chowk,Tithali Chowk,तिथली चौक,locality,Bhaktapur,Bagmati,27.6489,85.4093
 Yangdol,,,locality,Bhaktapur,Bagmati,27.6726,85.4539
 इकुडोल,Ikudol,इकुडोल,locality,Bhaktapur,Bagmati,27.66,85.3701
@@ -2956,6 +2956,7 @@ Yangdol,,,locality,Bhaktapur,Bagmati,27.6726,85.4539
 चमेलिडाँडा,Chamelidada,चमेलिडाँडा,locality,Bhaktapur,Bagmati,27.6367,85.3938
 चित्रपुर,Chitrapur,चित्रपुर,locality,Bhaktapur,Bagmati,27.6563,85.3814
 तारखाकल,Tarkhakal,तारखाकल,locality,Bhaktapur,Bagmati,27.6437,85.4023
+तिगानि,Tigani,तिगानि,locality,Bhaktapur,Bagmati,27.6961,85.3916
 तिथली चौक,Tithali Chowk,तिथली चौक,locality,Bhaktapur,Bagmati,27.6489,85.4093
 थापाटोल,Thapatol,थापाटोल,locality,Bhaktapur,Bagmati,27.6663,85.3913
 थिमिटार,Thimitar,थिमिटार,locality,Bhaktapur,Bagmati,27.6691,85.374
@@ -3962,7 +3963,7 @@ Ratachaur,,,hamlet,Dailekh,Karnali,28.7823,81.6434
 Ratikholagaun,,,hamlet,Dailekh,Karnali,28.7414,81.6355
 Ratimata,,,hamlet,Dailekh,Karnali,28.9223,81.5022
 Ratmela,,,hamlet,Dailekh,Karnali,28.9038,81.7526
-Rato mata,Rato mata,रातो माटा,hamlet,Dailekh,Karnali,28.7866,81.8363
+Rato Mata,Rato mata,रातो माटा,hamlet,Dailekh,Karnali,28.7866,81.8363
 Rawatbada,,,hamlet,Dailekh,Karnali,28.9311,81.5944
 Rawatbata,,,hamlet,Dailekh,Karnali,28.7803,81.6697
 Rawolbada,,,hamlet,Dailekh,Karnali,28.7844,81.6171
@@ -7718,7 +7719,7 @@ Murli Chowk,,,locality,Dhanusha,Madhesh,26.7221,85.9276
 Paakhar chowk,,,locality,Dhanusha,Madhesh,26.7707,85.9742
 Pidari Chowk,,Pidari Chok,locality,Dhanusha,Madhesh,26.7431,85.9217
 Ram Chowk,,,locality,Dhanusha,Madhesh,26.7275,85.9274
-Ramdaiya Chowk,Ramdaiya chowk,,locality,Dhanusha,Madhesh,26.8159,85.9492
+Ramdaiya chowk,Ramdaiya chowk,,locality,Dhanusha,Madhesh,26.8159,85.9492
 Shiv Chowk,,,locality,Dhanusha,Madhesh,26.7295,85.9293
 Tarapatti chowk,,,locality,Dhanusha,Madhesh,26.7837,85.9902
 Thera (artesian well),,,locality,Dhanusha,Madhesh,26.7779,85.9638
@@ -8502,14 +8503,14 @@ Palungtar Bazar,Palungtar Bazar,पालुङटार बजार,town,Gorkh
 लक्ष्मी बजार,Laxmi BaZaar,लक्ष्मी बजार,town,Gorkha,Gandaki,27.9681,84.6202
 Ajirkot,,,admin,Gorkha,Gandaki,28.2354,84.6724
 Bhimsen,,,admin,Gorkha,Gandaki,28.0016,84.7306
-Chum Nubri,,,admin,Gorkha,Gandaki,28.5409,84.8401
-Chumanuwri,,,admin,Gorkha,Gandaki,28.5409,84.8401
+Chum Nubri,,,admin,Gorkha,Gandaki,28.5408,84.8401
+Chumanuwri,,,admin,Gorkha,Gandaki,28.5408,84.8401
 Dharche,,,admin,Gorkha,Gandaki,28.313,84.9376
 Gandaki,,,admin,Gorkha,Gandaki,27.862,84.7077
 Sahid Lakhan,,,admin,Gorkha,Gandaki,27.928,84.6398
 Siranchok,,,admin,Gorkha,Gandaki,28.0856,84.5888
 Sulikot,,,admin,Gorkha,Gandaki,28.2056,84.725
-Tsum Nubri,,,admin,Gorkha,Gandaki,28.5409,84.8401
+Tsum Nubri,,,admin,Gorkha,Gandaki,28.5408,84.8401
 Aanppipal,,आनपिपल,village,Gorkha,Gandaki,28.0612,84.5184
 Aaru Chanuate,,,village,Gorkha,Gandaki,28.068,84.8193
 Abuwa,,,village,Gorkha,Gandaki,27.9393,84.5538
@@ -9068,6 +9069,7 @@ Ilam District,Ilam District,इलाम जिल्ला,admin,Ilam,Koshi,26.
 रोङ गाउँपालिका,Rong,रोङ गाउँपालिका,admin,Ilam,Koshi,26.8053,88.0739
 सन्दकपुर गाउँपालिका,Sandakpur,सन्दकपुर गाउँपालिका,admin,Ilam,Koshi,27.0472,87.9549
 सूर्योदय नगरपालिका,Suryodaya,सूर्योदय नगरपालिका,admin,Ilam,Koshi,26.8981,88.0524
+Bhawanitole Bhattarai Gaun,Bhawanitole Bhattarai Gaun,,village,Ilam,Koshi,26.8935,88.0289
 Chulachuli,Chulachuli,चुलाचुली,village,Ilam,Koshi,26.7047,87.7251
 Chupekaijal,,,village,Ilam,Koshi,26.7732,88.0029
 Fakphokthum,Fakphokthum,फाकफोकथुम,village,Ilam,Koshi,26.9649,87.7355
@@ -9075,7 +9077,7 @@ Fikkal,,फिक्कल,village,Ilam,Koshi,26.8952,88.0662
 Gairigau,,,village,Ilam,Koshi,26.7557,87.6875
 Lapchetar,,,village,Ilam,Koshi,26.7739,87.9608
 Lower Village Maghe,Lower Village Maghe,,village,Ilam,Koshi,26.9012,88.0175
-Maghe Gaun,Maghe Gaun,,village,Ilam,Koshi,26.8944,88.0288
+Maghe Gaun,Maghe Gaun,,village,Ilam,Koshi,26.8942,88.0287
 Maijogmai,Maijogmai,माईजोगमाई,village,Ilam,Koshi,26.9552,88.0214
 Mangalbare,,,village,Ilam,Koshi,26.9642,88.0931
 Mangsebung,Mangsebung,माङसेबुङ,village,Ilam,Koshi,26.8115,87.742
@@ -9087,8 +9089,9 @@ Wodare,Wodare,वोडारे,village,Ilam,Koshi,26.7771,88.0254
 चुलाचुली,Chulachuli,चुलाचुली,village,Ilam,Koshi,26.7047,87.7251
 तल्लो केराबारी गाउँ,Tallo Kerabari Village,,village,Ilam,Koshi,26.9069,88.0259
 फाकफोकथुम,Fakphokthum,फाकफोकथुम,village,Ilam,Koshi,26.9649,87.7355
+भवानीटोल भट्टराई गाउँ,Bhawanitole Bhattarai Gaun,,village,Ilam,Koshi,26.8935,88.0289
 माईजोगमाई,Maijogmai,माईजोगमाई,village,Ilam,Koshi,26.9552,88.0214
-माघे गाउँ,Maghe Gaun,,village,Ilam,Koshi,26.8944,88.0288
+माघे गाउँ,Maghe Gaun,,village,Ilam,Koshi,26.8942,88.0287
 माघे तल्लो गाउँ,Lower Village Maghe,,village,Ilam,Koshi,26.9012,88.0175
 माङसेबुङ,Mangsebung,माङसेबुङ,village,Ilam,Koshi,26.8115,87.742
 माथिल्लो केराबारी गाउँ,,,village,Ilam,Koshi,26.8988,88.0411
@@ -9809,6 +9812,7 @@ Laxmi Nagar,,,village,Kailali,Sudurpashchim,28.7519,80.5941
 Lokhari,,,village,Kailali,Sudurpashchim,28.6062,81.0028
 Lyakpur kamaiya basti,,,village,Kailali,Sudurpashchim,28.5531,81.1505
 Lyakpur kamaiya basti jamara wari,,,village,Kailali,Sudurpashchim,28.5491,81.1391
+Mahadewa महदेवा,,,village,Kailali,Sudurpashchim,28.6017,81.0033
 Mainpokhari,,,village,Kailali,Sudurpashchim,28.5786,81.0388
 Mala,,,village,Kailali,Sudurpashchim,28.9521,80.6357
 Malakheti,Malakheti,मालाखेती,village,Kailali,Sudurpashchim,28.8476,80.5569
@@ -10314,7 +10318,7 @@ Kanchanpur District,Kanchanpur District,कञ्चनपुर जिल्ल
 Krishnapur,,,admin,Kanchanpur,Sudurpashchim,28.8736,80.4736
 Laljhadi,,,admin,Kanchanpur,Sudurpashchim,28.7566,80.4254
 Mahakali,,,admin,Kanchanpur,Sudurpashchim,28.9052,80.0827
-Punarbas,,,admin,Kanchanpur,Sudurpashchim,28.6386,80.4751
+Punarbas,,,admin,Kanchanpur,Sudurpashchim,28.6387,80.4751
 Shuklaphanta,,,admin,Kanchanpur,Sudurpashchim,28.9259,80.3866
 कञ्चनपुर जिल्ला,Kanchanpur District,कञ्चनपुर जिल्ला,admin,Kanchanpur,Sudurpashchim,28.844,80.3072
 Ambhoj,Ambhoj,अम्भोज,village,Kanchanpur,Sudurpashchim,28.8508,80.0838
@@ -11915,7 +11919,7 @@ Narayan Tole,Narayan Tole,नारायण टोल,neighbourhood,Kathmandu,B
 Naya Baneshwar,Naya Baneshwar,नयाँ बानेश्वर,neighbourhood,Kathmandu,Bagmati,27.6926,85.3381
 Nayabasti,Nayabasti,नायाबस्ती,neighbourhood,Kathmandu,Bagmati,27.7172,85.37
 Nayabazar,Nayabazar,नयाँ बजार,neighbourhood,Kathmandu,Bagmati,27.7216,85.3075
-Nhaikantalla,,न्हैकनतल्ला,neighbourhood,Kathmandu,Bagmati,27.708,85.311
+Nhaikantalla,Nhaikantalla,न्हैकनतल्ला,neighbourhood,Kathmandu,Bagmati,27.708,85.311
 Nil Sarsaswati,Nil Sarsaswati,नील सरसवती,neighbourhood,Kathmandu,Bagmati,27.7201,85.3263
 Pa-chhin-Dwopa,Pa-chhin-Dwopa,पाछी द्वपा,neighbourhood,Kathmandu,Bagmati,27.6718,85.2794
 Pa-li-phah,,,neighbourhood,Kathmandu,Bagmati,27.6784,85.2755
@@ -12056,6 +12060,7 @@ Yaw-cho,Yaw-cho,यंचो,neighbourhood,Kathmandu,Bagmati,27.6633,85.272
 नारायण चौर,Narayan Chaur,नारायण चौर,neighbourhood,Kathmandu,Bagmati,27.7147,85.3255
 नारायण टोल,Narayan Tole,नारायण टोल,neighbourhood,Kathmandu,Bagmati,27.7378,85.3329
 नील सरसवती,Nil Sarsaswati,नील सरसवती,neighbourhood,Kathmandu,Bagmati,27.7201,85.3263
+न्हैकनतल्ला,Nhaikantalla,न्हैकनतल्ला,neighbourhood,Kathmandu,Bagmati,27.708,85.311
 पनेकु टोल,Paneku Tol,पनेकु टोल,neighbourhood,Kathmandu,Bagmati,27.7091,85.3394
 पन्ना हिटी,Panna Hiti,पन्ना हिटी,neighbourhood,Kathmandu,Bagmati,27.7137,85.3401
 पाछी द्वपा,Pa-chhin-Dwopa,पाछी द्वपा,neighbourhood,Kathmandu,Bagmati,27.6718,85.2794
@@ -15148,11 +15153,11 @@ Mustāng,Lo Manthang,लो मन्थाङ,town,Mustang,Gandaki,29.1828,83.9
 Barhagaun Muktikhsetra,,,admin,Mustang,Gandaki,28.8978,83.7651
 Dalome,,,admin,Mustang,Gandaki,29.0371,83.9333
 Gharapjhong,,,admin,Mustang,Gandaki,28.7684,83.7349
-Lomanthang,Lomanthang,लोमान्थाङ,admin,Mustang,Gandaki,29.2025,83.9291
-Mustang,Mustang,मुस्ताङ,admin,Mustang,Gandaki,28.9479,83.8654
+Lomanthang,Lomanthang,लोमान्थाङ,admin,Mustang,Gandaki,29.2022,83.9291
+Mustang,Mustang,मुस्ताङ,admin,Mustang,Gandaki,28.9476,83.8654
 Thasang,,,admin,Mustang,Gandaki,28.6894,83.6194
-मुस्ताङ,Mustang,मुस्ताङ,admin,Mustang,Gandaki,28.9479,83.8654
-लोमान्थाङ,Lomanthang,लोमान्थाङ,admin,Mustang,Gandaki,29.2025,83.9291
+मुस्ताङ,Mustang,मुस्ताङ,admin,Mustang,Gandaki,28.9476,83.8654
+लोमान्थाङ,Lomanthang,लोमान्थाङ,admin,Mustang,Gandaki,29.2022,83.9291
 Charang,,,village,Mustang,Gandaki,29.0926,83.9323
 Chele,,,village,Mustang,Gandaki,28.9311,83.827
 Chhukgaon,,,village,Mustang,Gandaki,28.9144,83.8199
@@ -15616,7 +15621,7 @@ Ambuchet,Ambuchet,अम्बुचेट,hamlet,Nuwakot,Bagmati,28.0175,85.081
 Angbu Danda,Angbu Danda,आङ्बु डाँडा,hamlet,Nuwakot,Bagmati,27.9664,85.4813
 Apenou village,Apenou village,अपेनौ गाउँ,hamlet,Nuwakot,Bagmati,27.985,85.4495
 Archale,Archale,अर्चले,hamlet,Nuwakot,Bagmati,28.017,85.1765
-Ashmure,,,hamlet,Nuwakot,Bagmati,27.8603,85.3117
+Ashmure,,,hamlet,Nuwakot,Bagmati,27.8603,85.3111
 Bagale,,,hamlet,Nuwakot,Bagmati,28.0283,85.0868
 Banchare Danda,Banchare Danda,बन्चरे डाँडा,hamlet,Nuwakot,Bagmati,27.7779,85.2292
 Beteni,,बेटेनी,hamlet,Nuwakot,Bagmati,27.8978,85.4147
@@ -15671,6 +15676,7 @@ Kajindada,Kajindada,काजिन डाँडा,hamlet,Nuwakot,Bagmati,27.86
 Kakani,Kakani,ककनी,hamlet,Nuwakot,Bagmati,27.8157,85.247
 Karki Gaun,Karki Gaun,कार्की गाउँ,hamlet,Nuwakot,Bagmati,28.0002,85.1727
 Kaseri village,Kaseri village,कसेरी गाउँ,hamlet,Nuwakot,Bagmati,28.0188,85.4638
+Katahare Basti,,,hamlet,Nuwakot,Bagmati,27.8557,85.3111
 Katunje village,Katunje village,कटुन्जे गाउँ,hamlet,Nuwakot,Bagmati,27.9734,85.4082
 Keureni,Keureni,केउरेनी,hamlet,Nuwakot,Bagmati,27.8385,85.2014
 Kharka,Kharka,खर्क,hamlet,Nuwakot,Bagmati,27.8359,85.16
@@ -16143,6 +16149,7 @@ Bairagi Tol,,,village,Parbat,Gandaki,28.358,83.5664
 Bajung,Bajung,,village,Parbat,Gandaki,28.2755,83.7178
 Bhukatangle,Bhukatangle,,village,Parbat,Gandaki,28.3448,83.7171
 Chanaute,Chanaute,,village,Parbat,Gandaki,28.2599,83.6905
+Chitre,Chitre,,village,Parbat,Gandaki,28.2517,83.7744
 Chuwa,Chuwa,,village,Parbat,Gandaki,28.2283,83.7045
 Deupur,Deupur,,village,Parbat,Gandaki,28.2925,83.743
 Deurali,Deurali,,village,Parbat,Gandaki,28.2993,83.726
@@ -16153,7 +16160,6 @@ Ramjha,Ramjha,,village,Parbat,Gandaki,28.2319,83.7597
 THAMA PIDALLA,,थामा पिडाल्ला,village,Parbat,Gandaki,28.3366,83.5931
 Tilahar,Tilahar,,village,Parbat,Gandaki,28.264,83.745
 bhuka,Bhukatangle,,village,Parbat,Gandaki,28.3448,83.7171
-chitre,Chitre,,village,Parbat,Gandaki,28.2517,83.7744
 ramja,Ramjha,,village,Parbat,Gandaki,28.2319,83.7597
 क्याङ्ग,Kyang,,village,Parbat,Gandaki,28.306,83.6838
 चित्रे,Chitre,,village,Parbat,Gandaki,28.2517,83.7744
@@ -16565,14 +16571,14 @@ Thotung,Thodung,थोडुङ,hamlet,Ramechhap,Bagmati,27.5897,86.3417
 शिवालय,Shivalaya,शिवालय,hamlet,Ramechhap,Bagmati,27.6091,86.2953
 सुर्के,Surkey,सुर्के,hamlet,Ramechhap,Bagmati,27.5054,85.9814
 सोत्रेखानी,Sotrekhani,सोत्रेखानी,hamlet,Ramechhap,Bagmati,27.5878,86.2916
-Rasuwa,Rasuwa,रसुवा जिल्ला,admin,Rasuwa,Bagmati,28.1754,85.46
-आमाछोदिङ्मो गाउँपालिका,Aamachhodingmo,आमाछोदिङ्मो गाउँपालिका,admin,Rasuwa,Bagmati,28.2161,85.2551
+Rasuwa,Rasuwa,रसुवा जिल्ला,admin,Rasuwa,Bagmati,28.1754,85.4599
+आमाछोदिङ्मो गाउँपालिका,Aamachhodingmo,आमाछोदिङ्मो गाउँपालिका,admin,Rasuwa,Bagmati,28.2161,85.2553
 उत्तरगया गाउँपालिका,Uttargaya,उत्तरगया गाउँपालिका,admin,Rasuwa,Bagmati,28.0706,85.1812
 कालिका गाउँपालिका,Kalika,कालिका गाउँपालिका,admin,Rasuwa,Bagmati,28.0288,85.2224
-गोसाइँकुण्ड गाउँपालिका,Gosaikunda,गोसाइँकुण्ड गाउँपालिका,admin,Rasuwa,Bagmati,28.2115,85.5144
+गोसाइँकुण्ड गाउँपालिका,Gosaikunda,गोसाइँकुण्ड गाउँपालिका,admin,Rasuwa,Bagmati,28.2115,85.5143
 नौकुण्ड गाउँपालिका,Naukunda,नौकुण्ड गाउँपालिका,admin,Rasuwa,Bagmati,28.0191,85.3116
-पार्वतीकुण्ड गाउँपालिका,Aamachhodingmo,आमाछोदिङ्मो गाउँपालिका,admin,Rasuwa,Bagmati,28.2161,85.2551
-रसुवा जिल्ला,Rasuwa,रसुवा जिल्ला,admin,Rasuwa,Bagmati,28.1754,85.46
+पार्वतीकुण्ड गाउँपालिका,Aamachhodingmo,आमाछोदिङ्मो गाउँपालिका,admin,Rasuwa,Bagmati,28.2161,85.2553
+रसुवा जिल्ला,Rasuwa,रसुवा जिल्ला,admin,Rasuwa,Bagmati,28.1754,85.4599
 Briddim,Briddim,बृद्‌धिम,suburb,Rasuwa,Bagmati,28.1995,85.367
 Chilime,Chilime,चिलिमे,suburb,Rasuwa,Bagmati,28.1836,85.3022
 Dandagaun,Dandagaun,डाँडागाउँ,suburb,Rasuwa,Bagmati,28.0369,85.1867
@@ -16659,6 +16665,9 @@ Jharkaleri,Jharkaleri,झर्कलेरी,hamlet,Rasuwa,Bagmati,28.0281,85.
 Kapthali,Kapthali,कप्ताली,hamlet,Rasuwa,Bagmati,27.9995,85.2605
 Khalchet,Khalchet,खालचेत,hamlet,Rasuwa,Bagmati,27.9996,85.2377
 Khangjim,Khangjim,खाङजिम,hamlet,Rasuwa,Bagmati,28.1768,85.3591
+Kigurching,,,hamlet,Rasuwa,Bagmati,28.1949,85.5878
+Kigurchiṅ,,,hamlet,Rasuwa,Bagmati,28.1949,85.5878
+Kingur Chin,,,hamlet,Rasuwa,Bagmati,28.1949,85.5878
 Komu,Komu,कोमु,hamlet,Rasuwa,Bagmati,28.0092,85.2538
 Kyangjin Gumba,Kyāṅjiṅ Gompā,क्याङजिन गोँपा,hamlet,Rasuwa,Bagmati,28.2124,85.5666
 Kyangjing Gompa,Kyāṅjiṅ Gompā,क्याङजिन गोँपा,hamlet,Rasuwa,Bagmati,28.2124,85.5666
@@ -18767,16 +18776,19 @@ Putalikholagaun,Putalikholagaun,पुतलिखोला गाउँ,hamlet,
 Ramri,Ramri,राम्री,hamlet,Rukum West,Karnali,28.6955,82.4365
 Ranja,Ranja,रान्जा,hamlet,Rukum West,Karnali,28.6547,82.3676
 Ratamata,Ratamata,रातामाटा,hamlet,Rukum West,Karnali,28.6259,82.3281
+Rawalbara,Rawalbara,रावलबारा,hamlet,Rukum West,Karnali,28.6269,82.4638
 Rupsepani,Rupsepani,रुप्सेपानी,hamlet,Rukum West,Karnali,28.6874,82.2338
 Sadhan Koshi,Sadhan Koshi,सधन कोशी,hamlet,Rukum West,Karnali,28.6149,82.364
 Sahare Jyula,Sahare Jyula,सहरे ज्यूला,hamlet,Rukum West,Karnali,28.6701,82.3105
+Salle,Salle,"सल्ले, रुकुम",hamlet,Rukum West,Karnali,28.6378,82.452
 Salleri,Salleri,सल्लेरी,hamlet,Rukum West,Karnali,28.6843,82.3878
-Salley,,"सल्ले, रुकुम",hamlet,Rukum West,Karnali,28.6378,82.452
 Sallichaur,Sallichaur,सल्लीचौर,hamlet,Rukum West,Karnali,28.6801,82.391
 Sano Lek,Sano Lek,सानो लेक,hamlet,Rukum West,Karnali,28.6383,82.3636
 Sarkimare,Sarkimare,सार्कीमारे,hamlet,Rukum West,Karnali,28.6359,82.343
 Saunepani,Saunepani,साउनेपानी,hamlet,Rukum West,Karnali,28.6862,82.4025
+Serigaun,Serigaun,सेरिगाउँ,hamlet,Rukum West,Karnali,28.623,82.4626
 Setigadgaun,Setigadgaun,सेतीगडगाउँ,hamlet,Rukum West,Karnali,28.6405,82.2736
+Shitalpokhari,Shitalpokhari,शितलपोखरी,hamlet,Rukum West,Karnali,28.6182,82.4682
 Sirchaur,Sirchaur,शिरचौर,hamlet,Rukum West,Karnali,28.6716,82.3496
 Sota Bagar,Sota Bagar,सोता बगर,hamlet,Rukum West,Karnali,28.7108,82.244
 Sulihalne,Sulihalne,सुलीहाल्ने,hamlet,Rukum West,Karnali,28.6507,82.3749
@@ -18821,6 +18833,7 @@ Tura,Tura,टुरा,hamlet,Rukum West,Karnali,28.7014,82.3077
 चर,Char,चर,hamlet,Rukum West,Karnali,28.6755,82.3051
 चौखे,Chaukhe,चौखे,hamlet,Rukum West,Karnali,28.6583,82.3714
 छहरा,Chhahara,छहरा,hamlet,Rukum West,Karnali,28.7003,82.3871
+छिनखेत,,,hamlet,Rukum West,Karnali,28.6735,82.459
 जंगलगाउँ,Jangalagaun,जंगलगाउँ,hamlet,Rukum West,Karnali,28.6891,82.2644
 जराचौर,Jarachaur,जराचौर,hamlet,Rukum West,Karnali,28.6578,82.3958
 जुम्ले पोखरी,Jumle Pokhari,जुम्ले पोखरी,hamlet,Rukum West,Karnali,28.6452,82.3541
@@ -18859,6 +18872,7 @@ Tura,Tura,टुरा,hamlet,Rukum West,Karnali,28.7014,82.3077
 बुस्यानी,Busyani,बुस्यानी,hamlet,Rukum West,Karnali,28.688,82.3614
 भडाले,Bhadale,भडाले,hamlet,Rukum West,Karnali,28.7214,82.3826
 भण्डारखोला गाउँ,Bhandarkholagaun,भण्डारखोला गाउँ,hamlet,Rukum West,Karnali,28.6865,82.2424
+माछमी,,,hamlet,Rukum West,Karnali,28.6367,82.431
 माझ्खर्क,Majhkharka,माझ्खर्क,hamlet,Rukum West,Karnali,28.7126,82.3296
 माझ्धारा,Majhdhara,माझ्धारा,hamlet,Rukum West,Karnali,28.7038,82.4112
 माथिल्लो अम्डाँडा,Mathillo Amdanda,माथिल्लो अम्डाँडा,hamlet,Rukum West,Karnali,28.6468,82.3426
@@ -18872,13 +18886,16 @@ Tura,Tura,टुरा,hamlet,Rukum West,Karnali,28.7014,82.3077
 रातामाटा,Ratamata,रातामाटा,hamlet,Rukum West,Karnali,28.6259,82.3281
 रान्जा,Ranja,रान्जा,hamlet,Rukum West,Karnali,28.6547,82.3676
 राम्री,Ramri,राम्री,hamlet,Rukum West,Karnali,28.6955,82.4365
+रावलबारा,Rawalbara,रावलबारा,hamlet,Rukum West,Karnali,28.6269,82.4638
 रुप्सेपानी,Rupsepani,रुप्सेपानी,hamlet,Rukum West,Karnali,28.6874,82.2338
 लक्कुडाँडा,Lakkudanda,लक्कुडाँडा,hamlet,Rukum West,Karnali,28.6298,82.36
 लगनचौर,Laganchaur,लगनचौर,hamlet,Rukum West,Karnali,28.6228,82.3609
 लापा,Lapa,लापा,hamlet,Rukum West,Karnali,28.7023,82.428
+शितलपोखरी,Shitalpokhari,शितलपोखरी,hamlet,Rukum West,Karnali,28.6182,82.4682
 शिरचौर,Sirchaur,शिरचौर,hamlet,Rukum West,Karnali,28.6716,82.3496
 सधन कोशी,Sadhan Koshi,सधन कोशी,hamlet,Rukum West,Karnali,28.6149,82.364
 सल्लीचौर,Sallichaur,सल्लीचौर,hamlet,Rukum West,Karnali,28.6801,82.391
+सल्ले,Salle,"सल्ले, रुकुम",hamlet,Rukum West,Karnali,28.6378,82.452
 सल्लेरी,Salleri,सल्लेरी,hamlet,Rukum West,Karnali,28.6843,82.3878
 सहरे ज्यूला,Sahare Jyula,सहरे ज्यूला,hamlet,Rukum West,Karnali,28.6701,82.3105
 साउनेपानी,Saunepani,साउनेपानी,hamlet,Rukum West,Karnali,28.6862,82.4025
@@ -18886,6 +18903,7 @@ Tura,Tura,टुरा,hamlet,Rukum West,Karnali,28.7014,82.3077
 सार्कीमारे,Sarkimare,सार्कीमारे,hamlet,Rukum West,Karnali,28.6359,82.343
 सुलीहाल्ने,Sulihalne,सुलीहाल्ने,hamlet,Rukum West,Karnali,28.6507,82.3749
 सेतीगडगाउँ,Setigadgaun,सेतीगडगाउँ,hamlet,Rukum West,Karnali,28.6405,82.2736
+सेरिगाउँ,Serigaun,सेरिगाउँ,hamlet,Rukum West,Karnali,28.623,82.4626
 सोता बगर,Sota Bagar,सोता बगर,hamlet,Rukum West,Karnali,28.7108,82.244
 स्यान्ला,Syanla,स्यान्ला,hamlet,Rukum West,Karnali,28.6738,82.3752
 स्याला,Syala,स्याला,hamlet,Rukum West,Karnali,28.6727,82.372
@@ -19664,7 +19682,7 @@ Sankhuwasabha,Sankhuwasabha,सङ्खुवासभा,admin,Sankhuwasabha,K
 चैनपुर नगरपालिका,Chainpur,चैनपुर नगरपालिका,admin,Sankhuwasabha,Koshi,27.3089,87.3564
 धर्मदेवी नगरपालिका,Dharmadevi,धर्मदेवी नगरपालिका,admin,Sankhuwasabha,Koshi,27.2018,87.3541
 पाँचखपन नगरपालिका,Panchakhapan,पाँचखपन नगरपालिका,admin,Sankhuwasabha,Koshi,27.3524,87.3227
-भोटखोला गाउँपालिका,Bhotkhola,भोटखोला गाउँपालिका,admin,Sankhuwasabha,Koshi,27.7487,87.4245
+भोटखोला गाउँपालिका,Bhotkhola,भोटखोला गाउँपालिका,admin,Sankhuwasabha,Koshi,27.7489,87.4245
 मकालु गाउँपालिका,Makalu,मकालु गाउँपालिका,admin,Sankhuwasabha,Koshi,27.7287,87.2561
 मादी नगरपालिका,Madi,मादी नगरपालिका,admin,Sankhuwasabha,Koshi,27.2522,87.4104
 सङ्खुवासभा जिल्ला,Sankhuwasabha,सङ्खुवासभा,admin,Sankhuwasabha,Koshi,27.5467,87.309
@@ -20319,7 +20337,7 @@ shreepur pound,,,village,Sarlahi,Madhesh,26.9418,85.5039
 हरिपुर,Haripur,हरिपुर,village,Sarlahi,Madhesh,27.0177,85.5698
 Mahabir sthan,,,neighbourhood,Sarlahi,Madhesh,26.8586,85.4636
 Pokharitol,Pokharitol,पोखरीटोल,neighbourhood,Sarlahi,Madhesh,27.0083,85.6426
-SOKNAHA BAZAR,SOKNAHA BAZAR,,neighbourhood,Sarlahi,Madhesh,26.9481,85.6771
+Soknaha Bazar,SOKNAHA BAZAR,,neighbourhood,Sarlahi,Madhesh,26.9481,85.6771
 mahadev chowk,,,neighbourhood,Sarlahi,Madhesh,26.8574,85.4632
 पोखरीटोल,Pokharitol,पोखरीटोल,neighbourhood,Sarlahi,Madhesh,27.0083,85.6426
 3 no. Inar Tole,3 no. Inar Tole,३ नं इनार टोल,hamlet,Sarlahi,Madhesh,27.0198,85.488
@@ -21280,7 +21298,7 @@ Sindupalchock,Sindhupalchowk,सिन्धुपाल्चोक जिल�
 Sindupalchok,Sindhupalchowk,सिन्धुपाल्चोक जिल्ला,admin,Sindhupalchok,Bagmati,27.9066,85.7534
 ईन्द्रावती गाउँपालिका,Indrawati,ईन्द्रावती गाउँपालिका,admin,Sindhupalchok,Bagmati,27.7856,85.6321
 चौतारा साँगाचोकगढी नगरपालिका,Chautara Sangachok Gadhi,चौतारा साँगाचोकगढी नगरपालिका,admin,Sindhupalchok,Bagmati,27.7513,85.7247
-जुगल गाउँपालिका,Jugal,जुगल गाउँपालिका,admin,Sindhupalchok,Bagmati,28.0033,85.7923
+जुगल गाउँपालिका,Jugal,जुगल गाउँपालिका,admin,Sindhupalchok,Bagmati,28.0032,85.7923
 त्रिपुरासुन्दरी गाउँपालिका,Tripurasundari,त्रिपुरासुन्दरी गाउँपालिका,admin,Sindhupalchok,Bagmati,27.7482,85.9468
 पाँचपोखरी थाङपाल गाउँपालिका,Panchpokhari Thangpal,पाँचपोखरी थाङपाल गाउँपालिका,admin,Sindhupalchok,Bagmati,28.0083,85.632
 बलेफी गाउँपालिका,Balefi,बलेफी गाउँपालिका,admin,Sindhupalchok,Bagmati,27.7866,85.8189
@@ -21375,6 +21393,7 @@ Thumpakhar,Thumpakhar,थुमपक्खर,suburb,Sindhupalchok,Bagmati,27.7
 सेलाङ,Selang,सेलाङ,suburb,Sindhupalchok,Bagmati,27.851,85.7495
 Balefi,Balefi,बलेफी,village,Sindhupalchok,Bagmati,27.7568,85.7992
 Bhotekoshi,Bhotekoshi,भोटेकोशी,village,Sindhupalchok,Bagmati,27.9054,85.9211
+Golchi,,,village,Sindhupalchok,Bagmati,27.8501,85.9184
 Helambu,Helambu,हेलम्बु,village,Sindhupalchok,Bagmati,27.9284,85.5557
 Indrawati,Indrawati,ईन्द्रावती,village,Sindhupalchok,Bagmati,27.8119,85.623
 Jugal,Jugal,जुगल,village,Sindhupalchok,Bagmati,27.8541,85.7844
@@ -21966,7 +21985,7 @@ Laṅden,Lungdhen,,hamlet,Solukhumbu,Koshi,27.9053,86.6369
 Leldum,,,hamlet,Solukhumbu,Koshi,27.5711,86.7177
 Leushyasa,Lawi Schyasa,लवी स्यासा,hamlet,Solukhumbu,Koshi,27.8296,86.7388
 Lidhunga,,,hamlet,Solukhumbu,Koshi,27.5166,86.7941
-Lobuche,Lobuche,लोबुचे,hamlet,Solukhumbu,Koshi,27.9481,86.8102
+Lobuche,Lobuche,लोबुचे,hamlet,Solukhumbu,Koshi,27.9481,86.8101
 Lokchesko,,,hamlet,Solukhumbu,Koshi,27.5327,86.8724
 Lungdhen,Lungdhen,,hamlet,Solukhumbu,Koshi,27.9053,86.6369
 Luza,,,hamlet,Solukhumbu,Koshi,27.8934,86.7191
@@ -22045,7 +22064,7 @@ khoria,khoria,खोरिया,hamlet,Solukhumbu,Koshi,27.4799,86.5604
 नाजिङ्दिङ्मा,Najingdingma,नाजिङ्दिङ्मा,hamlet,Solukhumbu,Koshi,27.5693,86.7998
 फेरिचे,Pheriche,फेरिचे,hamlet,Solukhumbu,Koshi,27.8934,86.82
 लवी स्यासा,Lawi Schyasa,लवी स्यासा,hamlet,Solukhumbu,Koshi,27.8296,86.7388
-लोबुचे,Lobuche,लोबुचे,hamlet,Solukhumbu,Koshi,27.9481,86.8102
+लोबुचे,Lobuche,लोबुचे,hamlet,Solukhumbu,Koshi,27.9481,86.8101
 सनासा,Sanasa,सनासा,hamlet,Solukhumbu,Koshi,27.8254,86.7304
 Ḍole,Dhole,,hamlet,Solukhumbu,Koshi,27.8666,86.7309
 Bhedigoth,Bhedigoth,,locality,Solukhumbu,Koshi,27.6187,86.6116
@@ -23107,7 +23126,7 @@ Syala,,,hamlet,Surkhet,Karnali,28.6191,81.7497
 Syanokholagaun,,,hamlet,Surkhet,Karnali,28.5411,81.8083
 Tadi,,,hamlet,Surkhet,Karnali,28.5604,81.7378
 Talagaun,,,hamlet,Surkhet,Karnali,28.9662,81.0798
-Talbanri,,,hamlet,Surkhet,Karnali,28.4496,81.7273
+Talbari,,,hamlet,Surkhet,Karnali,28.4496,81.7273
 Tallo Beteni,Tallo Beteni,तल्लो बेतेनी,hamlet,Surkhet,Karnali,28.373,81.8986
 Tallo Bharleni,,,hamlet,Surkhet,Karnali,28.4812,81.8248
 Tallo Biju,,,hamlet,Surkhet,Karnali,28.8316,81.3439
@@ -23599,12 +23618,12 @@ bhisma bazaar,,,locality,Tanahun,Gandaki,27.938,84.4075
 Phungling,Phungling,फुङलिङ,town,Taplejung,Koshi,27.3587,87.6727
 ताप्लेजुङ,Phungling,फुङलिङ,town,Taplejung,Koshi,27.3587,87.6727
 फुङलिङ,Phungling,फुङलिङ,town,Taplejung,Koshi,27.3587,87.6727
-Taplejung,Taplejung,ताप्लेजुङ,admin,Taplejung,Koshi,27.6107,87.8229
+Taplejung,Taplejung,ताप्लेजुङ,admin,Taplejung,Koshi,27.6104,87.8229
 Yangwarak,Yangwarak,याङवरक गाउँपालिका,admin,Taplejung,Koshi,27.3273,87.9238
 आठराई त्रिवेणी गाउँपालिका,Aathrai Tribeni,आठराई त्रिवेणी गाउँपालिका,admin,Taplejung,Koshi,27.3199,87.6191
-ताप्लेजुङ जिल्ला,Taplejung,ताप्लेजुङ,admin,Taplejung,Koshi,27.6107,87.8229
+ताप्लेजुङ जिल्ला,Taplejung,ताप्लेजुङ,admin,Taplejung,Koshi,27.6104,87.8229
 पाथीभरा याङवरक गाउँपालिका,Pathibhara Yangwarak,पाथीभरा याङवरक गाउँपालिका,admin,Taplejung,Koshi,27.3254,87.7558
-फक्ताङलुङ गाउँपालिका,Phaktanglung,फक्ताङलुङ गाउँपालिका,admin,Taplejung,Koshi,27.6796,87.9257
+फक्ताङलुङ गाउँपालिका,Phaktanglung,फक्ताङलुङ गाउँपालिका,admin,Taplejung,Koshi,27.6793,87.9257
 फुङलिङ नगरपालिका,Phungling,फुङलिङ नगरपालिका,admin,Taplejung,Koshi,27.3835,87.7133
 मिक्वाखोला गाउँपालिका,Mikwakhola,मिक्वाखोला गाउँपालिका,admin,Taplejung,Koshi,27.5574,87.6224
 मेरिङदेन गाउँपालिका,Meringden,मेरिङदेन गाउँपालिका,admin,Taplejung,Koshi,27.4809,87.546
@@ -24117,6 +24136,7 @@ Yokma,,,hamlet,Taplejung,Koshi,27.4666,87.6056
 सेकाथुम,Sekathum,सेकाथुम,hamlet,Taplejung,Koshi,27.5383,87.8055
 Birendra Chowk,,,locality,Taplejung,Koshi,27.3581,87.6718
 Kami Danda,Kami Danda,,locality,Taplejung,Koshi,27.3588,87.671
+Pangling Hill,,,locality,Taplejung,Koshi,27.5675,87.8653
 Laligurans,Laligurans,लालीगुराँस,town,Terhathum,Koshi,27.1305,87.4067
 Myanglung,Myanglung,म्याङलुङ,town,Terhathum,Koshi,27.1254,87.5366
 म्याङलुङ,Myanglung,म्याङलुङ,town,Terhathum,Koshi,27.1254,87.5366
