@@ -1,8 +1,8 @@
 {
-  "built_at": "2026-12-06T02:13:12+00:00",
+  "built_at": "2026-12-06T02:43:23+00:00",
   "totals": {
     "doctors": 40876,
-    "doctors_located": 31507,
+    "doctors_located": 31516,
     "places": 6604,
     "places_hospital": 1107,
     "places_clinic": 3003,
@@ -80,7 +80,7 @@
             26.8735,
             87.6872
           ],
-          "doctors": 1316
+          "doctors": 1317
         },
         {
           "name": "Okhaldhunga",
@@ -231,7 +231,7 @@
             26.7902,
             87.0143
           ],
-          "doctors": 1086
+          "doctors": 1087
         },
         {
           "name": "Sarlahi",
@@ -312,7 +312,7 @@
             27.8177,
             85.5657
           ],
-          "doctors": 6912
+          "doctors": 6913
         },
         {
           "name": "Kavrepalanchok",
@@ -513,7 +513,7 @@
             28.1292,
             84.5588
           ],
-          "doctors": 357
+          "doctors": 358
         }
       ]
     },
@@ -564,7 +564,7 @@
             28.259,
             82.8052
           ],
-          "doctors": 513
+          "doctors": 514
         },
         {
           "name": "Gulmi",
@@ -584,7 +584,7 @@
             27.8112,
             83.2314
           ],
-          "doctors": 322
+          "doctors": 323
         },
         {
           "name": "Palpa",
@@ -644,7 +644,7 @@
             27.7679,
             83.633
           ],
-          "doctors": 1242
+          "doctors": 1243
         }
       ]
     },
@@ -665,7 +665,7 @@
             29.136,
             81.9269
           ],
-          "doctors": 65
+          "doctors": 66
         },
         {
           "name": "Dolpa",
@@ -856,7 +856,7 @@
             29.1373,
             80.5557
           ],
-          "doctors": 178
+          "doctors": 179
         }
       ]
     }
