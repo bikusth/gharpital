@@ -1,8 +1,8 @@
 {
-  "built_at": "2026-12-06T02:43:23+00:00",
+  "built_at": "2026-12-06T03:13:34+00:00",
   "totals": {
     "doctors": 40876,
-    "doctors_located": 31516,
+    "doctors_located": 31518,
     "places": 6604,
     "places_hospital": 1107,
     "places_clinic": 3003,
@@ -292,7 +292,7 @@
             28.3466,
             85.2702
           ],
-          "doctors": 181
+          "doctors": 182
         },
         {
           "name": "Dolakha",
@@ -544,7 +544,7 @@
             28.3379,
             82.1942
           ],
-          "doctors": 354
+          "doctors": 355
         },
         {
           "name": "Bardiya",
