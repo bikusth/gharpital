@@ -1,8 +1,8 @@
 {
-  "built_at": "2026-12-06T05:14:15+00:00",
+  "built_at": "2026-12-06T05:44:26+00:00",
   "totals": {
-    "doctors": 40877,
-    "doctors_located": 31528,
+    "doctors": 40879,
+    "doctors_located": 31543,
     "places": 6604,
     "places_hospital": 1107,
     "places_clinic": 3003,
@@ -191,7 +191,7 @@
             27.1339,
             86.2597
           ],
-          "doctors": 1265
+          "doctors": 1269
         },
         {
           "name": "Mahottari",
@@ -201,7 +201,7 @@
             27.1684,
             85.9452
           ],
-          "doctors": 1197
+          "doctors": 1198
         },
         {
           "name": "Parsa",
@@ -231,7 +231,7 @@
             26.7902,
             87.0143
           ],
-          "doctors": 1087
+          "doctors": 1088
         },
         {
           "name": "Sarlahi",
@@ -241,7 +241,7 @@
             27.1949,
             85.8159
           ],
-          "doctors": 597
+          "doctors": 598
         },
         {
           "name": "Siraha",
@@ -312,7 +312,7 @@
             27.8177,
             85.5657
           ],
-          "doctors": 6913
+          "doctors": 6914
         },
         {
           "name": "Kavrepalanchok",
@@ -433,7 +433,7 @@
             28.6133,
             84.2759
           ],
-          "doctors": 1070
+          "doctors": 1071
         },
         {
           "name": "Lamjung",
@@ -534,7 +534,7 @@
             28.112,
             83.3305
           ],
-          "doctors": 184
+          "doctors": 185
         },
         {
           "name": "Banke",
@@ -544,7 +544,7 @@
             28.3379,
             82.1942
           ],
-          "doctors": 355
+          "doctors": 359
         },
         {
           "name": "Bardiya",
@@ -644,7 +644,7 @@
             27.7679,
             83.633
           ],
-          "doctors": 1243
+          "doctors": 1244
         }
       ]
     },
