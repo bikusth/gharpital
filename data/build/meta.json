@@ -1,8 +1,8 @@
 {
-  "built_at": "2026-12-06T04:13:55+00:00",
+  "built_at": "2026-12-06T04:44:05+00:00",
   "totals": {
     "doctors": 40877,
-    "doctors_located": 31527,
+    "doctors_located": 31528,
     "places": 6604,
     "places_hospital": 1107,
     "places_clinic": 3003,
@@ -332,7 +332,7 @@
             27.6935,
             85.4434
           ],
-          "doctors": 2123
+          "doctors": 2124
         },
         {
           "name": "Makwanpur",
