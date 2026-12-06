@@ -1,8 +1,8 @@
 {
-  "built_at": "2026-12-06T03:43:45+00:00",
+  "built_at": "2026-12-06T04:13:55+00:00",
   "totals": {
     "doctors": 40877,
-    "doctors_located": 31524,
+    "doctors_located": 31527,
     "places": 6604,
     "places_hospital": 1107,
     "places_clinic": 3003,
@@ -60,7 +60,7 @@
             26.7996,
             88.188
           ],
-          "doctors": 673
+          "doctors": 674
         },
         {
           "name": "Khotang",
@@ -211,7 +211,7 @@
             27.4632,
             84.9731
           ],
-          "doctors": 840
+          "doctors": 841
         },
         {
           "name": "Rautahat",
@@ -594,7 +594,7 @@
             27.9579,
             84.0285
           ],
-          "doctors": 356
+          "doctors": 357
         },
         {
           "name": "Parasi",
