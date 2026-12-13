@@ -1,8 +1,8 @@
 {
-  "built_at": "2026-12-13T09:07:12+00:00",
+  "built_at": "2026-12-13T09:20:14+00:00",
   "totals": {
-    "doctors": 40888,
-    "doctors_located": 31593,
+    "doctors": 40916,
+    "doctors_located": 31619,
     "places": 6604,
     "places_hospital": 1107,
     "places_clinic": 3003,
@@ -50,7 +50,7 @@
             27.1062,
             88.1849
           ],
-          "doctors": 95
+          "doctors": 96
         },
         {
           "name": "Jhapa",
@@ -60,7 +60,7 @@
             26.7996,
             88.188
           ],
-          "doctors": 675
+          "doctors": 677
         },
         {
           "name": "Khotang",
@@ -191,7 +191,7 @@
             27.1339,
             86.2597
           ],
-          "doctors": 1269
+          "doctors": 1271
         },
         {
           "name": "Mahottari",
@@ -201,7 +201,7 @@
             27.1684,
             85.9452
           ],
-          "doctors": 1207
+          "doctors": 1208
         },
         {
           "name": "Parsa",
@@ -221,7 +221,7 @@
             27.2329,
             85.5031
           ],
-          "doctors": 449
+          "doctors": 450
         },
         {
           "name": "Saptari",
@@ -231,7 +231,7 @@
             26.7902,
             87.0143
           ],
-          "doctors": 1091
+          "doctors": 1092
         },
         {
           "name": "Sarlahi",
@@ -241,7 +241,7 @@
             27.1949,
             85.8159
           ],
-          "doctors": 602
+          "doctors": 604
         },
         {
           "name": "Siraha",
@@ -251,7 +251,7 @@
             26.9342,
             86.5546
           ],
-          "doctors": 912
+          "doctors": 913
         }
       ]
     },
@@ -292,7 +292,7 @@
             28.3466,
             85.2702
           ],
-          "doctors": 182
+          "doctors": 183
         },
         {
           "name": "Dolakha",
@@ -312,7 +312,7 @@
             27.8177,
             85.5657
           ],
-          "doctors": 6917
+          "doctors": 6919
         },
         {
           "name": "Kavrepalanchok",
@@ -332,7 +332,7 @@
             27.6935,
             85.4434
           ],
-          "doctors": 2125
+          "doctors": 2126
         },
         {
           "name": "Makwanpur",
@@ -352,7 +352,7 @@
             28.0913,
             85.4971
           ],
-          "doctors": 235
+          "doctors": 236
         },
         {
           "name": "Ramechhap",
@@ -382,7 +382,7 @@
             27.451,
             86.3899
           ],
-          "doctors": 130
+          "doctors": 131
         },
         {
           "name": "Sindhupalchok",
@@ -392,7 +392,7 @@
             28.2026,
             86.065
           ],
-          "doctors": 132
+          "doctors": 133
         }
       ]
     },
@@ -433,7 +433,7 @@
             28.6133,
             84.2759
           ],
-          "doctors": 1074
+          "doctors": 1075
         },
         {
           "name": "Lamjung",
@@ -564,7 +564,7 @@
             28.259,
             82.8052
           ],
-          "doctors": 515
+          "doctors": 517
         },
         {
           "name": "Gulmi",
@@ -614,7 +614,7 @@
             28.362,
             83.0975
           ],
-          "doctors": 103
+          "doctors": 104
         },
         {
           "name": "Rolpa",
@@ -644,7 +644,7 @@
             27.7679,
             83.633
           ],
-          "doctors": 1246
+          "doctors": 1249
         }
       ]
     },
@@ -796,7 +796,7 @@
             30.0542,
             81.5647
           ],
-          "doctors": 73
+          "doctors": 74
         },
         {
           "name": "Bajura",
