@@ -1,8 +1,8 @@
 {
-  "built_at": "2026-12-13T09:20:14+00:00",
+  "built_at": "2026-12-19T23:34:22+00:00",
   "totals": {
-    "doctors": 40916,
-    "doctors_located": 31619,
+    "doctors": 40953,
+    "doctors_located": 31654,
     "places": 6604,
     "places_hospital": 1107,
     "places_clinic": 3003,
@@ -30,7 +30,7 @@
             27.4621,
             87.2754
           ],
-          "doctors": 83
+          "doctors": 84
         },
         {
           "name": "Dhankuta",
@@ -80,7 +80,7 @@
             26.8735,
             87.6872
           ],
-          "doctors": 1317
+          "doctors": 1318
         },
         {
           "name": "Okhaldhunga",
@@ -120,7 +120,7 @@
             28.1131,
             87.0102
           ],
-          "doctors": 69
+          "doctors": 70
         },
         {
           "name": "Sunsari",
@@ -181,7 +181,7 @@
             27.3657,
             85.2693
           ],
-          "doctors": 467
+          "doctors": 469
         },
         {
           "name": "Dhanusha",
@@ -191,7 +191,7 @@
             27.1339,
             86.2597
           ],
-          "doctors": 1271
+          "doctors": 1273
         },
         {
           "name": "Mahottari",
@@ -201,7 +201,7 @@
             27.1684,
             85.9452
           ],
-          "doctors": 1208
+          "doctors": 1209
         },
         {
           "name": "Parsa",
@@ -211,7 +211,7 @@
             27.4632,
             84.9731
           ],
-          "doctors": 842
+          "doctors": 846
         },
         {
           "name": "Rautahat",
@@ -221,7 +221,7 @@
             27.2329,
             85.5031
           ],
-          "doctors": 450
+          "doctors": 451
         },
         {
           "name": "Saptari",
@@ -231,7 +231,7 @@
             26.7902,
             87.0143
           ],
-          "doctors": 1092
+          "doctors": 1094
         },
         {
           "name": "Sarlahi",
@@ -241,7 +241,7 @@
             27.1949,
             85.8159
           ],
-          "doctors": 604
+          "doctors": 606
         },
         {
           "name": "Siraha",
@@ -251,7 +251,7 @@
             26.9342,
             86.5546
           ],
-          "doctors": 913
+          "doctors": 914
         }
       ]
     },
@@ -272,7 +272,7 @@
             27.7287,
             85.5251
           ],
-          "doctors": 1170
+          "doctors": 1174
         },
         {
           "name": "Chitwan",
@@ -312,7 +312,7 @@
             27.8177,
             85.5657
           ],
-          "doctors": 6919
+          "doctors": 6923
         },
         {
           "name": "Kavrepalanchok",
@@ -332,7 +332,7 @@
             27.6935,
             85.4434
           ],
-          "doctors": 2126
+          "doctors": 2127
         },
         {
           "name": "Makwanpur",
@@ -352,7 +352,7 @@
             28.0913,
             85.4971
           ],
-          "doctors": 236
+          "doctors": 238
         },
         {
           "name": "Ramechhap",
@@ -362,7 +362,7 @@
             27.8325,
             86.5728
           ],
-          "doctors": 98
+          "doctors": 99
         },
         {
           "name": "Rasuwa",
@@ -423,7 +423,7 @@
             28.7506,
             85.198
           ],
-          "doctors": 362
+          "doctors": 363
         },
         {
           "name": "Kaski",
@@ -534,7 +534,7 @@
             28.112,
             83.3305
           ],
-          "doctors": 185
+          "doctors": 186
         },
         {
           "name": "Banke",
@@ -544,7 +544,7 @@
             28.3379,
             82.1942
           ],
-          "doctors": 359
+          "doctors": 360
         },
         {
           "name": "Bardiya",
@@ -564,7 +564,7 @@
             28.259,
             82.8052
           ],
-          "doctors": 517
+          "doctors": 518
         },
         {
           "name": "Gulmi",
@@ -644,7 +644,7 @@
             27.7679,
             83.633
           ],
-          "doctors": 1249
+          "doctors": 1250
         }
       ]
     },
