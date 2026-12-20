@@ -1,8 +1,8 @@
 {
-  "built_at": "2026-12-20T03:35:35+00:00",
+  "built_at": "2026-12-20T04:05:46+00:00",
   "totals": {
     "doctors": 40953,
-    "doctors_located": 31650,
+    "doctors_located": 31649,
     "places": 6604,
     "places_hospital": 1107,
     "places_clinic": 3003,
@@ -322,7 +322,7 @@
             27.7569,
             85.881
           ],
-          "doctors": 613
+          "doctors": 612
         },
         {
           "name": "Lalitpur",
@@ -392,7 +392,7 @@
             28.2026,
             86.065
           ],
-          "doctors": 133
+          "doctors": 134
         }
       ]
     },
@@ -564,7 +564,7 @@
             28.259,
             82.8052
           ],
-          "doctors": 518
+          "doctors": 517
         },
         {
           "name": "Gulmi",
