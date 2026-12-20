@@ -1,8 +1,8 @@
 {
-  "built_at": "2026-12-20T02:35:16+00:00",
+  "built_at": "2026-12-20T03:05:25+00:00",
   "totals": {
     "doctors": 40953,
-    "doctors_located": 31653,
+    "doctors_located": 31652,
     "places": 6604,
     "places_hospital": 1107,
     "places_clinic": 3003,
@@ -191,7 +191,7 @@
             27.1339,
             86.2597
           ],
-          "doctors": 1273
+          "doctors": 1272
         },
         {
           "name": "Mahottari",
@@ -272,7 +272,7 @@
             27.7287,
             85.5251
           ],
-          "doctors": 1174
+          "doctors": 1173
         },
         {
           "name": "Chitwan",
@@ -312,7 +312,7 @@
             27.8177,
             85.5657
           ],
-          "doctors": 6923
+          "doctors": 6924
         },
         {
           "name": "Kavrepalanchok",
