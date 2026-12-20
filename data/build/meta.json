@@ -1,8 +1,8 @@
 {
-  "built_at": "2026-12-20T03:05:25+00:00",
+  "built_at": "2026-12-20T03:35:35+00:00",
   "totals": {
     "doctors": 40953,
-    "doctors_located": 31652,
+    "doctors_located": 31650,
     "places": 6604,
     "places_hospital": 1107,
     "places_clinic": 3003,
@@ -292,7 +292,7 @@
             28.3466,
             85.2702
           ],
-          "doctors": 183
+          "doctors": 182
         },
         {
           "name": "Dolakha",
@@ -312,7 +312,7 @@
             27.8177,
             85.5657
           ],
-          "doctors": 6924
+          "doctors": 6925
         },
         {
           "name": "Kavrepalanchok",
@@ -342,7 +342,7 @@
             27.7122,
             85.5102
           ],
-          "doctors": 200
+          "doctors": 199
         },
         {
           "name": "Nuwakot",
@@ -594,7 +594,7 @@
             27.9579,
             84.0285
           ],
-          "doctors": 358
+          "doctors": 357
         },
         {
           "name": "Parasi",
