@@ -1,8 +1,8 @@
 {
-  "built_at": "2026-12-20T04:30:57+00:00",
+  "built_at": "2026-12-27T00:11:54+00:00",
   "totals": {
     "doctors": 40953,
-    "doctors_located": 31649,
+    "doctors_located": 31651,
     "places": 6604,
     "places_hospital": 1107,
     "places_clinic": 3003,
@@ -191,7 +191,7 @@
             27.1339,
             86.2597
           ],
-          "doctors": 1272
+          "doctors": 1273
         },
         {
           "name": "Mahottari",
@@ -241,7 +241,7 @@
             27.1949,
             85.8159
           ],
-          "doctors": 606
+          "doctors": 607
         },
         {
           "name": "Siraha",
@@ -302,7 +302,7 @@
             28.1742,
             86.5546
           ],
-          "doctors": 92
+          "doctors": 91
         },
         {
           "name": "Kathmandu",
@@ -362,7 +362,7 @@
             27.8325,
             86.5728
           ],
-          "doctors": 99
+          "doctors": 100
         },
         {
           "name": "Rasuwa",
