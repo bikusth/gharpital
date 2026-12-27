@@ -1,8 +1,8 @@
 {
-  "built_at": "2026-12-27T02:42:43+00:00",
+  "built_at": "2026-12-27T03:12:54+00:00",
   "totals": {
     "doctors": 40953,
-    "doctors_located": 31662,
+    "doctors_located": 31664,
     "places": 6604,
     "places_hospital": 1107,
     "places_clinic": 3003,
@@ -60,7 +60,7 @@
             26.7996,
             88.188
           ],
-          "doctors": 676
+          "doctors": 677
         },
         {
           "name": "Khotang",
@@ -776,7 +776,7 @@
             29.3867,
             81.5816
           ],
-          "doctors": 71
+          "doctors": 72
         },
         {
           "name": "Baitadi",
