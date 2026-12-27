@@ -1,8 +1,8 @@
 {
-  "built_at": "2026-12-27T03:43:03+00:00",
+  "built_at": "2026-12-27T04:13:13+00:00",
   "totals": {
     "doctors": 40953,
-    "doctors_located": 31666,
+    "doctors_located": 31687,
     "places": 6604,
     "places_hospital": 1107,
     "places_clinic": 3003,
@@ -50,7 +50,7 @@
             27.1062,
             88.1849
           ],
-          "doctors": 96
+          "doctors": 97
         },
         {
           "name": "Jhapa",
@@ -60,7 +60,7 @@
             26.7996,
             88.188
           ],
-          "doctors": 677
+          "doctors": 678
         },
         {
           "name": "Khotang",
@@ -130,7 +130,7 @@
             26.8785,
             87.3539
           ],
-          "doctors": 953
+          "doctors": 954
         },
         {
           "name": "Taplejung",
@@ -191,7 +191,7 @@
             27.1339,
             86.2597
           ],
-          "doctors": 1276
+          "doctors": 1279
         },
         {
           "name": "Mahottari",
@@ -201,7 +201,7 @@
             27.1684,
             85.9452
           ],
-          "doctors": 1211
+          "doctors": 1212
         },
         {
           "name": "Parsa",
@@ -211,7 +211,7 @@
             27.4632,
             84.9731
           ],
-          "doctors": 847
+          "doctors": 848
         },
         {
           "name": "Rautahat",
@@ -221,7 +221,7 @@
             27.2329,
             85.5031
           ],
-          "doctors": 451
+          "doctors": 453
         },
         {
           "name": "Saptari",
@@ -272,7 +272,7 @@
             27.7287,
             85.5251
           ],
-          "doctors": 1172
+          "doctors": 1173
         },
         {
           "name": "Chitwan",
@@ -282,7 +282,7 @@
             27.8805,
             84.7965
           ],
-          "doctors": 915
+          "doctors": 919
         },
         {
           "name": "Dhading",
@@ -322,7 +322,7 @@
             27.7569,
             85.881
           ],
-          "doctors": 613
+          "doctors": 614
         },
         {
           "name": "Lalitpur",
@@ -332,7 +332,7 @@
             27.6935,
             85.4434
           ],
-          "doctors": 2127
+          "doctors": 2128
         },
         {
           "name": "Makwanpur",
@@ -423,7 +423,7 @@
             28.7506,
             85.198
           ],
-          "doctors": 363
+          "doctors": 364
         },
         {
           "name": "Kaski",
@@ -433,7 +433,7 @@
             28.6133,
             84.2759
           ],
-          "doctors": 1077
+          "doctors": 1078
         },
         {
           "name": "Lamjung",
@@ -584,7 +584,7 @@
             27.8112,
             83.2314
           ],
-          "doctors": 324
+          "doctors": 325
         },
         {
           "name": "Palpa",
@@ -604,7 +604,7 @@
             27.6933,
             83.9062
           ],
-          "doctors": 100
+          "doctors": 99
         },
         {
           "name": "Pyuthan",
@@ -644,7 +644,7 @@
             27.7679,
             83.633
           ],
-          "doctors": 1250
+          "doctors": 1251
         }
       ]
     },
@@ -826,7 +826,7 @@
             30.2467,
             81.1087
           ],
-          "doctors": 51
+          "doctors": 52
         },
         {
           "name": "Doti",
