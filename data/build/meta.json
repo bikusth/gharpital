@@ -1,8 +1,8 @@
 {
-  "built_at": "2026-12-27T02:12:34+00:00",
+  "built_at": "2026-12-27T02:42:43+00:00",
   "totals": {
     "doctors": 40953,
-    "doctors_located": 31661,
+    "doctors_located": 31662,
     "places": 6604,
     "places_hospital": 1107,
     "places_clinic": 3003,
@@ -201,7 +201,7 @@
             27.1684,
             85.9452
           ],
-          "doctors": 1212
+          "doctors": 1211
         },
         {
           "name": "Parsa",
@@ -433,7 +433,7 @@
             28.6133,
             84.2759
           ],
-          "doctors": 1076
+          "doctors": 1077
         },
         {
           "name": "Lamjung",
@@ -513,7 +513,7 @@
             28.1292,
             84.5588
           ],
-          "doctors": 359
+          "doctors": 360
         }
       ]
     },
