@@ -1,8 +1,8 @@
 {
-  "built_at": "2026-12-27T00:11:54+00:00",
+  "built_at": "2026-12-27T00:42:04+00:00",
   "totals": {
     "doctors": 40953,
-    "doctors_located": 31651,
+    "doctors_located": 31656,
     "places": 6604,
     "places_hospital": 1107,
     "places_clinic": 3003,
@@ -191,7 +191,7 @@
             27.1339,
             86.2597
           ],
-          "doctors": 1273
+          "doctors": 1274
         },
         {
           "name": "Mahottari",
@@ -211,7 +211,7 @@
             27.4632,
             84.9731
           ],
-          "doctors": 846
+          "doctors": 847
         },
         {
           "name": "Rautahat",
@@ -251,7 +251,7 @@
             26.9342,
             86.5546
           ],
-          "doctors": 914
+          "doctors": 915
         }
       ]
     },
@@ -322,7 +322,7 @@
             27.7569,
             85.881
           ],
-          "doctors": 612
+          "doctors": 613
         },
         {
           "name": "Lalitpur",
@@ -392,7 +392,7 @@
             28.2026,
             86.065
           ],
-          "doctors": 134
+          "doctors": 136
         }
       ]
     },
@@ -564,7 +564,7 @@
             28.259,
             82.8052
           ],
-          "doctors": 517
+          "doctors": 516
         },
         {
           "name": "Gulmi",
