@@ -1,8 +1,8 @@
 {
-  "built_at": "2026-12-27T01:12:14+00:00",
+  "built_at": "2026-12-27T01:42:24+00:00",
   "totals": {
     "doctors": 40953,
-    "doctors_located": 31656,
+    "doctors_located": 31659,
     "places": 6604,
     "places_hospital": 1107,
     "places_clinic": 3003,
@@ -191,7 +191,7 @@
             27.1339,
             86.2597
           ],
-          "doctors": 1274
+          "doctors": 1276
         },
         {
           "name": "Mahottari",
@@ -241,7 +241,7 @@
             27.1949,
             85.8159
           ],
-          "doctors": 607
+          "doctors": 608
         },
         {
           "name": "Siraha",
@@ -433,7 +433,7 @@
             28.6133,
             84.2759
           ],
-          "doctors": 1075
+          "doctors": 1076
         },
         {
           "name": "Lamjung",
@@ -483,7 +483,7 @@
             27.8696,
             84.4307
           ],
-          "doctors": 188
+          "doctors": 187
         },
         {
           "name": "Parbat",
