@@ -1,8 +1,8 @@
 {
-  "built_at": "2026-12-27T03:12:54+00:00",
+  "built_at": "2026-12-27T03:43:03+00:00",
   "totals": {
     "doctors": 40953,
-    "doctors_located": 31664,
+    "doctors_located": 31666,
     "places": 6604,
     "places_hospital": 1107,
     "places_clinic": 3003,
@@ -251,7 +251,7 @@
             26.9342,
             86.5546
           ],
-          "doctors": 916
+          "doctors": 918
         }
       ]
     },
