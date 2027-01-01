@@ -1,16 +1,16 @@
 {
-  "built_at": "2026-12-27T05:08:34+00:00",
+  "built_at": "2027-01-01T11:46:38+00:00",
   "totals": {
     "doctors": 40953,
-    "doctors_located": 31760,
-    "places": 6604,
-    "places_hospital": 1107,
-    "places_clinic": 3003,
-    "places_dentist": 412,
+    "doctors_located": 31761,
+    "places": 6619,
+    "places_hospital": 1109,
+    "places_clinic": 3011,
+    "places_dentist": 414,
     "places_optometry": 260,
-    "places_specialized": 100,
-    "places_pharmacy": 1552,
-    "places_ayurveda": 170
+    "places_specialized": 101,
+    "places_pharmacy": 1553,
+    "places_ayurveda": 171
   },
   "provinces": [
     {
@@ -332,7 +332,7 @@
             27.6935,
             85.4434
           ],
-          "doctors": 2131
+          "doctors": 2132
         },
         {
           "name": "Makwanpur",
